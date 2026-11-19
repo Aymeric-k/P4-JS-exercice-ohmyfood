@@ -333,6 +333,78 @@
   font-weight: 500;
 }
 
+/* Not Found Pages */
+.notFound {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 1rem;
+  min-height: 60vh;
+  padding: 4rem 1rem;
+}
+
+.notFoundIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: #99E2D0;
+  color: white;
+  font-size: 2rem;
+  animation: notFoundFloat 3s ease-in-out infinite;
+}
+
+.notFoundCode {
+  font-family: var(--font-shrikhand);
+  font-size: clamp(4rem, 15vw, 7rem);
+  line-height: 1;
+  background: linear-gradient(to bottom right, #FF79DA, #9356DC);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.notFoundTitle {
+  font-size: 1.5rem;
+}
+
+.notFoundText {
+  max-width: 420px;
+  color: #666;
+  line-height: 1.5;
+}
+
+/* Bouton de retour : même style que les boutons dégradés du site */
+.notFoundLink {
+  margin-top: 1rem;
+  background: linear-gradient(to bottom right, #FF79DA, #9356DC);
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 25px;
+  font-weight: 500;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.notFoundLink:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+@keyframes notFoundFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .notFoundIcon {
+    animation: none;
+  }
+}
+
 /* Restaurant Card Component */
 .restaurant {
   position: relative;
