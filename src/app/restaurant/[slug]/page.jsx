@@ -2,7 +2,7 @@ import MenuItem from '@/components/MenuItem/MenuItem'
 import RestaurantHeader from '@/components/RestaurantHeader/RestaurantHeader'
 import { restaurants } from '@/data/restaurants.json'
 import Image from 'next/image'
-
+import { notFound } from 'next/navigation'
 export default async function RestoPage({ params }) {
   const slugResto = (await params).slug
   const restaurant = restaurants.find((resto) => resto.slug === slugResto)
